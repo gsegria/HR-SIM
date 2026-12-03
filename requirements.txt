@@ -1,0 +1,3 @@
+# dbus-python and PyGObject are best installed from Ubuntu apt packages.
+# This file documents the Python runtime dependency.
+dbus-python
