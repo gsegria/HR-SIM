@@ -28,6 +28,22 @@ It generates simulated Heart Rate, SpO₂, HRV, battery, and device-status value
 
 The Android phone connects to the Ubuntu BLE peripheral using nRF Connect for Mobile to discover services and inspect simulated data.
 
+## HR-SIM – BLE Health Monitoring Demo
+
+![HR-SIM Web](demo/demo03.jfif)
+
+A BLE-based health monitoring featuring:
+- Heart Rate
+- SpO₂ Simulation
+- HRV (RMSSD / SDNN)
+- Battery Monitoring
+- BLE Connectivity
+
+### Future Development
+- Enhanced Web GUI
+- Real-time monitoring dashboard
+- Sensor data integration
+
 ## 3. System Requirements
 
 - NVIDIA Jetson or ROCK 5B+ running Ubuntu (22.04 target environment)
