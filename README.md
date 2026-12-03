@@ -20,11 +20,11 @@ It generates simulated Heart Rate, SpO₂, HRV, battery, and device-status value
 
 ### Jetson / ROCK BLE Simulator
 
-![HR-SIM BLE Simulator](demo/demo01.png)
+![HR-SIM BLE Simulator](demo/demo01.jpg)
 
 ### Android Mobile Connection
 
-![HR-SIM Mobile BLE Connection](demo/demo02.png)
+![HR-SIM Mobile BLE Connection](demo/demo02.jpg)
 
 The Android phone connects to the Ubuntu BLE peripheral using nRF Connect for Mobile to discover services and inspect simulated data.
 
